@@ -10,7 +10,6 @@ import org.testng.annotations.BeforeMethod;
 import pages.*;
 import utilities.WindowManager;
 import java.time.Duration;
-
 public class BaseTest {
 
     protected WebDriver driver;

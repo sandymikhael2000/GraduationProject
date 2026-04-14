@@ -1,7 +1,6 @@
 package tests;
 import java.util.List;
 import java.util.Set;
-
 import org.openqa.selenium.WebElement;
 import org.openqa.selenium.support.ui.ExpectedConditions;
 import static org.testng.Assert.assertEquals;
@@ -10,11 +9,10 @@ import static org.testng.Assert.assertNotNull;
 import static org.testng.Assert.assertTrue;
 import org.testng.annotations.Listeners;
 import org.testng.annotations.Test;
-
 import base.BaseTest;
-import io.qameta.allure.testng.AllureTestNg;
 
-@Listeners({AllureTestNg.class})
+
+@Listeners({io.qameta.allure.testng.AllureTestNg.class})
 public class TestCases extends BaseTest {
     @Test(priority = 1)
     public void searchWithValidKeyword() {
